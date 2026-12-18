@@ -19,7 +19,7 @@ Onda Mundial es una app de **radio por internet** para Android: escucha estacion
 - ⏰ **Despertador con radio**: despierta con tu estación favorita, volumen que sube suave y botón para posponer. Si la estación falla, suena un tono de respaldo.
 - 🧩 **Widget** para tu pantalla de inicio: play/pausa sin abrir la app.
 - 🚗 **Modo coche** con botones gigantes y soporte de **Android Auto** (Mi Mezcla, Favoritas, Top México, Cerca de ti y Recientes desde la pantalla del coche).
-- 🗺️ **Mapa de México**: toca un estado y escucha sus radios.
+- 🗺️ **Mapa de México de verdad**: los 32 estados con su forma real y zoom al centro para los estados chicos. Toca un estado y escucha sus radios.
 - 🇲🇽 **Top México** y 🌍 **Top Global**, cada uno en su lugar y en orden.
 - Todas las estaciones de México, con búsqueda por nombre, género, estado y municipio.
 - 📍 **Radios cerca de ti**: elige tu estado y municipio y escucha las de tu rumbo. Tu elección se guarda solo en tu teléfono.
