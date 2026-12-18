@@ -15,13 +15,18 @@
 
 Onda Mundial es una app de **radio por internet** para Android: escucha estaciones de México y de todo el mundo, ordenadas y fáciles de encontrar.
 
+- 🎧 **Mi Mezcla**: tu radio personal, calculada en tu teléfono según lo que escuchas, tus favoritos, la hora y tu rumbo. Con botón "Otra" para saltar.
+- ⏰ **Despertador con radio**: despierta con tu estación favorita, volumen que sube suave y botón para posponer. Si la estación falla, suena un tono de respaldo.
+- 🧩 **Widget** para tu pantalla de inicio: play/pausa sin abrir la app.
+- 🚗 **Modo coche** con botones gigantes y soporte de **Android Auto** (Mi Mezcla, Favoritas, Top México, Cerca de ti y Recientes desde la pantalla del coche).
+- 🗺️ **Mapa de México**: toca un estado y escucha sus radios.
 - 🇲🇽 **Top México** y 🌍 **Top Global**, cada uno en su lugar y en orden.
-- Todas las estaciones de México, con búsqueda por nombre y por género.
+- Todas las estaciones de México, con búsqueda por nombre, género, estado y municipio.
 - 📍 **Radios cerca de ti**: elige tu estado y municipio y escucha las de tu rumbo. Tu elección se guarda solo en tu teléfono.
 - Países del mundo con sus estaciones, favoritos y recientes.
 - Reproductor con controles en la notificación y pantalla de bloqueo, y temporizador para dormir.
-- Tema claro, oscuro o automático, y actualización desde dentro de la app.
-- Sin cuenta, sin anuncios y sin rastreo. Tus favoritos y tu rumbo nunca salen de tu teléfono.
+- Tema claro, oscuro o **automático que sigue a tu teléfono en vivo**, y actualización desde dentro de la app.
+- Sin cuenta, sin anuncios y sin rastreo. Tus favoritos, tu rumbo y tu historial de Mi Mezcla nunca salen de tu teléfono.
 
 ## Descargar
 
@@ -38,16 +43,52 @@ Ahí encontrarás el archivo `onda-mundial-vX.Y.apk` más reciente. Pesa menos d
 
 Las versiones siguientes se actualizan **desde dentro de la app**: te avisa cuando haya una nueva, la descarga y solo confirmas la instalación, sin perder tus favoritos.
 
-## Aviso importante
+### Agregar el widget
 
-- Es **radio por internet**: necesita conexión y **consume datos móviles** mientras escuchas. Con Wi‑Fi no hay problema; con datos, ten en cuenta tu plan.
-- Las estaciones pertenecen a sus respectivas emisoras y se escuchan desde sus transmisiones públicas. Onda Mundial solo las organiza y reproduce; no descarga ni graba audio.
-- Requiere Android 7.0 o superior.
+Mantén presionado un espacio vacío de tu pantalla de inicio → **Widgets** → busca **Onda Mundial** → arrástralo donde quieras. Toca ▶/⏸ para reproducir o pausar sin abrir la app.
+
+### Android Auto
+
+Conecta tu teléfono al coche y busca Onda Mundial en la pantalla. Como la app se instala fuera de Google Play, Android Auto puede no mostrarla hasta que actives **"Fuentes desconocidas"**: en el teléfono abre **Android Auto → Ajustes →** toca varias veces **"Versión"** para activar el modo desarrollador → menú **⋮ → Ajustes de desarrollador → Fuentes desconocidas**. Es un paso único.
+
+## Privacidad
+
+*Actualizado el 18 de diciembre de 2026.*
+
+- **Sin cuenta y sin rastreo:** no te pedimos registrarte, no hay anuncios y no seguimos tu actividad.
+- **Todo se guarda solo en tu teléfono:** favoritos, recientes, tu rumbo, el tema, tu historial de escucha de Mi Mezcla y tus alarmas. Nada de eso se envía a Angitana Studio ni a ningún servidor nuestro (no tenemos servidor). El historial de Mi Mezcla se puede borrar en la app (ℹ️ Acerca).
+- **Tu rumbo lo eliges tú a mano:** la app no usa GPS ni conoce tu ubicación real.
+- **Conexiones que hace la app, y por qué:** (1) el directorio **Radio Browser** (radio-browser.info) para buscar estaciones; (2) la **transmisión pública de cada emisora** para que suene la radio; (3) **GitHub** solo para revisar si hay actualización y descargarla. Como en cualquier conexión a internet, esos servicios pueden ver tu dirección IP y la hora de la conexión; nosotros no recibimos esos datos.
+
+## Términos de uso
+
+- Onda Mundial es **gratis** y para **uso personal**. Se ofrece **tal cual, sin garantía** de que una estación, el directorio o una función estén siempre disponibles.
+- **Las estaciones y su contenido pertenecen a sus emisoras.** Onda Mundial solo organiza y reproduce sus transmisiones públicas en vivo: **no aloja, no descarga ni graba audio**.
+- No uses la app para saltarte restricciones geográficas o de derechos de una emisora. Si una estación no se escucha en tu país, es decisión de la emisora.
+- Si una emisora quiere salir de la app, puede pedirlo en este repositorio y la quitamos.
+- Puedes compartir el archivo oficial de descarga. No puedes vender la app, modificarla ni repartir versiones alteradas como si fueran oficiales.
+
+## Avisos importantes
+
+- Es **radio por internet**: necesita conexión y **consume datos móviles** mientras escuchas, también con el despertador y en el coche. Con Wi-Fi no hay problema; con datos, ten en cuenta tu plan.
+- **Despertador:** depende de tu teléfono. Si se apaga, se queda sin batería, o el modo No molestar / ahorro de batería bloquea la app, puede no sonar. Si la estación falla, suena un tono de respaldo. No sustituye una alarma crítica: para algo muy importante, pon también la alarma de tu reloj.
+- **Modo coche y Android Auto:** úsalos sin distraerte de manejar. Prepara tu estación antes de salir.
+- Requiere **Android 7.0 o superior**.
+
+## Permisos, en lenguaje simple
+
+- **Internet:** buscar estaciones, escuchar la radio y revisar actualizaciones.
+- **Notificaciones:** mostrar la estación que suena y la pantalla del despertador.
+- **Servicio en primer plano (multimedia):** seguir escuchando con la pantalla apagada.
+- **Despertar el teléfono / vibración:** que la radio y la alarma no se corten con la pantalla apagada y que el despertador vibre.
+- **Iniciar al encender:** reprogramar tu despertador si reinicias el teléfono.
+- **Pantalla completa del despertador:** mostrar Posponer/Apagar sobre la pantalla de bloqueo.
+- **Instalar actualizaciones:** instalar la nueva versión que la app descargó y verificó; Android siempre te pide confirmar.
+- No pedimos ubicación, contactos, cámara, micrófono ni archivos.
 
 ## Sobre este repositorio
 
 Este espacio es solo para **descargar la app ya compilada** y sus actualizaciones. No contiene el código fuente.
 
----
-
-<p align="center">Hecha con 💙 por <strong>Angitana Studio</strong></p>
+© 2026 **Angitana Studio**. Onda Mundial, su nombre, logo y diseño son de Angitana Studio.
+Contacto y descargas oficiales: **github.com/angitstudioh/onda-mundial**
