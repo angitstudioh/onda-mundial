@@ -13,8 +13,15 @@
 
 ## ¿Qué es Onda Mundial?
 
-Onda Mundial es una app de **radio por internet** para Android: escucha estaciones de México y de todo el mundo, ordenadas y fáciles de encontrar.
+Onda Mundial es una app de **audio por internet** para Android: escucha estaciones de México y de todo el mundo, sigue podcasts y despierta con el clima y los titulares de tu rumbo, todo ordenado y fácil de encontrar.
 
+- 🎙️ **Podcasts**: busca y sigue podcasts, escucha episodios en streaming y continúa donde ibas, con velocidad 1x–2x. Tus seguidos y posiciones se guardan solo en tu teléfono.
+- 🧠 **DJ inteligente**: arma tu día según la hora, lo que escuchas, tus favoritos y tu rumbo, con anuncios cortos de voz de tu propio teléfono. Si una estación falla, salta sola a la siguiente.
+- ☀️ **Mi mañana**: clima de tu rumbo (Open-Meteo) y titulares de México (La Jornada) leídos en voz alta con un toque, o al apagar el despertador si así lo eliges.
+- 🎧 **Colecciones vivas**: Para trabajar, Para manejar, Para la fiesta, Para dormir y Mañaneras, con estaciones reales y un toque para sonar.
+- 🌙 **Sonidos para dormir**: lluvia, río y ruido blanco generados en tu teléfono, sin gastar datos, con temporizador que se desvanece.
+- 🔗 **Compartir por link**: manda una estación o tus favoritas con un link que abre Onda Mundial en el otro teléfono, sin cuentas. Y **respalda** tus favoritos, rumbo y ajustes en un archivo tuyo.
+- 🎚️ **Ecualizador** sencillo: Normal, Graves, Voz clara o Fiesta.
 - 🎧 **Mi Mezcla**: tu radio personal, calculada en tu teléfono según lo que escuchas, tus favoritos, la hora y tu rumbo. Con botón "Otra" para saltar.
 - ⏰ **Despertador con radio**: despierta con tu estación favorita, volumen que sube suave y botón para posponer. Si la estación falla, suena un tono de respaldo.
 - 🧩 **Widget** para tu pantalla de inicio: play/pausa sin abrir la app.
@@ -56,21 +63,21 @@ Conecta tu teléfono al coche y busca Onda Mundial en la pantalla. Como la app s
 *Actualizado el 18 de diciembre de 2026.*
 
 - **Sin cuenta y sin rastreo:** no te pedimos registrarte, no hay anuncios y no seguimos tu actividad.
-- **Todo se guarda solo en tu teléfono:** favoritos, recientes, tu rumbo, el tema, tu historial de escucha de Mi Mezcla y tus alarmas. Nada de eso se envía a Angitana Studio ni a ningún servidor nuestro (no tenemos servidor). El historial de Mi Mezcla se puede borrar en la app (ℹ️ Acerca).
+- **Todo se guarda solo en tu teléfono:** favoritos, recientes, tu rumbo, el tema, tu historial de escucha de Mi Mezcla, tus podcasts seguidos y posiciones, y tus alarmas. Nada de eso se envía a Angitana Studio ni a ningún servidor nuestro (no tenemos servidor). El historial de Mi Mezcla se puede borrar en la app (ℹ️ Acerca).
 - **Tu rumbo lo eliges tú a mano:** la app no usa GPS ni conoce tu ubicación real.
-- **Conexiones que hace la app, y por qué:** (1) el directorio **Radio Browser** (radio-browser.info) para buscar estaciones; (2) la **transmisión pública de cada emisora** para que suene la radio; (3) **GitHub** solo para revisar si hay actualización y descargarla. Como en cualquier conexión a internet, esos servicios pueden ver tu dirección IP y la hora de la conexión; nosotros no recibimos esos datos.
+- **Conexiones que hace la app, y por qué:** (1) el directorio **Radio Browser** (radio-browser.info) para buscar estaciones; (2) la **transmisión pública de cada emisora** para que suene la radio; (3) el **directorio de podcasts de Apple** (iTunes Search) y el **RSS público de cada podcast** para buscar y escuchar episodios; (4) **Open-Meteo** para el clima, al que solo se le manda el nombre del municipio/estado que elegiste; (5) los **titulares RSS de La Jornada** para Mi mañana; y (6) **GitHub** solo para revisar si hay actualización y descargarla. La voz que anuncia y lee es la de tu propio teléfono. Como en cualquier conexión a internet, esos servicios pueden ver tu dirección IP y la hora de la conexión; nosotros no recibimos esos datos.
 
 ## Términos de uso
 
 - Onda Mundial es **gratis** y para **uso personal**. Se ofrece **tal cual, sin garantía** de que una estación, el directorio o una función estén siempre disponibles.
-- **Las estaciones y su contenido pertenecen a sus emisoras.** Onda Mundial solo organiza y reproduce sus transmisiones públicas en vivo: **no aloja, no descarga ni graba audio**.
+- **Las estaciones, los podcasts y su contenido pertenecen a sus emisoras y creadores.** Onda Mundial solo organiza y reproduce sus transmisiones y episodios públicos en streaming: **no aloja, no descarga ni graba audio**. Los titulares son de La Jornada, con crédito en la app; el clima es de Open-Meteo.
 - No uses la app para saltarte restricciones geográficas o de derechos de una emisora. Si una estación no se escucha en tu país, es decisión de la emisora.
 - Si una emisora quiere salir de la app, puede pedirlo en este repositorio y la quitamos.
 - Puedes compartir el archivo oficial de descarga. No puedes vender la app, modificarla ni repartir versiones alteradas como si fueran oficiales.
 
 ## Avisos importantes
 
-- Es **radio por internet**: necesita conexión y **consume datos móviles** mientras escuchas, también con el despertador y en el coche. Con Wi-Fi no hay problema; con datos, ten en cuenta tu plan.
+- Es **audio por internet**: la radio y los podcasts necesitan conexión y **consumen datos móviles** mientras escuchas, también con el despertador y en el coche. Los sonidos para dormir se generan en tu teléfono y no gastan datos. Con Wi-Fi no hay problema; con datos, ten en cuenta tu plan.
 - **Despertador:** depende de tu teléfono. Si se apaga, se queda sin batería, o el modo No molestar / ahorro de batería bloquea la app, puede no sonar. Si la estación falla, suena un tono de respaldo. No sustituye una alarma crítica: para algo muy importante, pon también la alarma de tu reloj.
 - **Modo coche y Android Auto:** úsalos sin distraerte de manejar. Prepara tu estación antes de salir.
 - Requiere **Android 7.0 o superior**.
@@ -84,7 +91,7 @@ Conecta tu teléfono al coche y busca Onda Mundial en la pantalla. Como la app s
 - **Iniciar al encender:** reprogramar tu despertador si reinicias el teléfono.
 - **Pantalla completa del despertador:** mostrar Posponer/Apagar sobre la pantalla de bloqueo.
 - **Instalar actualizaciones:** instalar la nueva versión que la app descargó y verificó; Android siempre te pide confirmar.
-- No pedimos ubicación, contactos, cámara, micrófono ni archivos.
+- No pedimos ubicación, contactos, cámara ni micrófono. El respaldo se guarda y se lee solo en el archivo que tú eliges.
 
 ## Sobre este repositorio
 
