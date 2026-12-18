@@ -17,7 +17,7 @@ Onda Mundial es una app de **audio por internet** para Android: escucha estacion
 
 - 🎙️ **Podcasts**: busca y sigue podcasts, escucha episodios en streaming y continúa donde ibas, con velocidad 1x–2x. Tus seguidos y posiciones se guardan solo en tu teléfono.
 - 🧠 **DJ inteligente**: arma tu día según la hora, lo que escuchas, tus favoritos y tu rumbo, con anuncios cortos de voz. Si una estación falla, salta sola a la siguiente.
-- 🗣️ **Voz realista descargable (opcional)**: en Ajustes puedes descargar una sola vez (~68 MB, mejor con WiFi) una voz neuronal en español para el DJ y Mi mañana. Después funciona **sin internet**, todo en tu teléfono, y puedes borrarla cuando quieras. La app sigue pesando menos de 1 MB.
+- 🗣️ **Voz realista descargable (opcional)**: en Ajustes puedes descargar una sola vez (~68 MB, mejor con WiFi) una voz neuronal en español para el DJ y Mi mañana. Después funciona **sin internet**, todo en tu teléfono, y puedes borrarla cuando quieras. En Ajustes se ve si está activa o el motivo si algo falla. La app sigue pesando menos de 1 MB.
 - ☀️ **Mi mañana**: clima de tu rumbo (Open-Meteo) y titulares de México (La Jornada) leídos en voz alta con un toque, o al apagar el despertador si así lo eliges.
 - 🎧 **Colecciones vivas**: Para trabajar, Para manejar, Para la fiesta, Para dormir y Mañaneras, con estaciones reales y un toque para sonar.
 - 🌙 **Sonidos para dormir**: lluvia, río y ruido blanco generados en tu teléfono, sin gastar datos, con temporizador que se desvanece.
