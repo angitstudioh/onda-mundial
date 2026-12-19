@@ -30,7 +30,9 @@ Onda Mundial es una app de **radio por internet** para Android, limpia y directa
 - 🚗 **Modo coche** con botones gigantes y soporte de **Android Auto** (Favoritas, Cerca de ti, México y Recientes desde la pantalla del coche).
 - 🔗 **Compartir por link**: manda una estación o tus favoritas con un link que abre Onda Mundial en el otro teléfono, sin cuentas. Y **respalda** tus favoritas, recientes, rumbo y ajustes en un archivo tuyo.
 - 🌙 Temporizador para dormir, controles en la notificación y pantalla de bloqueo.
+- 🔋 **Sin actividad fantasma**: si minimizas la app o apagas la pantalla, la radio sigue sonando; si la cierras por completo (la quitas de recientes), la reproducción se detiene y no sigue consumiendo datos ni batería.
 - Tema claro, oscuro o **automático que sigue a tu teléfono en vivo**, y actualización desde dentro de la app.
+- 🛡️ **Actualización obligatoria por seguridad**: la app busca sola si hay una versión nueva al abrirla; si la hay, la versión anterior queda obsoleta y te pide actualizar para seguir escuchando (se instala encima, sin perder tus datos, y Android te pide confirmar). Si no tienes internet y no se conoce una versión nueva, la radio sigue funcionando normal.
 - Sin cuenta, sin anuncios y sin rastreo. Tus favoritas, recientes y tu rumbo nunca salen de tu teléfono.
 
 ## Descargar
