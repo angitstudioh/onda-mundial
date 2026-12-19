@@ -23,6 +23,7 @@ Onda Mundial es una app de **radio por internet** para Android, limpia y directa
 - 🎵 **Canción que suena**: cuando la emisora manda el título, lo ves en el reproductor, la notificación y Android Auto.
 - 🏷️ **Nombres cortos y logos de cada emisora**: nada de nombres gigantes que tapan el reproductor; cada estación muestra su logo público (con caché en tu teléfono) o un avatar bonito si no tiene.
 - 👤 **Perfil de cada emisora**: portada, logo grande, ciudad, géneros, calidad disponible, canción que suena, sitio web y emisoras parecidas.
+- 📶 **Las listas cargan aunque la red tropiece**: la app reintenta entre espejos del directorio y, si no hay conexión, muestra tu última lista guardada en el teléfono en vez de una pantalla vacía.
 - 📴 **Si una radio no responde**, la app prueba sola sus otras transmisiones y, si ninguna suena, te lo dice claro y te sugiere otra. Las caídas conocidas se marcan en la lista.
 - ⏰ **Despertador con radio**: despierta con tu estación favorita, volumen que sube suave y botón para posponer. Si la estación falla, suena un tono de respaldo.
 - 🧩 **Widget** para tu pantalla de inicio: play/pausa sin abrir la app.
