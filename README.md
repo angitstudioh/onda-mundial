@@ -15,6 +15,7 @@
 
 Onda Mundial es una app de **radio por internet** para Android, limpia y directa: solo estaciones en vivo, fáciles de encontrar y con la mejor transmisión disponible.
 
+- 🗺️ **Mapa del mundo explorable**: la pantalla principal es un mapa real con puntos de emisoras pegados a su lugar; arrastras, acercas, tocas un punto y ves las radios de ahí — tocas una y suena. Calles al acercar a una ciudad, océano negro puro en modo oscuro AMOLED.
 - 🇲🇽 **México por estado y municipio**, con **mapa real de los 32 estados** (también los chicos del centro, con zoom): toca un estado, se marca sin confusión con tu rumbo y ves sus radios agrupadas por municipio.
 - 🌎 **Mundo por país**: estaciones de todo el planeta, con buscador y géneros.
 - 📍 **Cerca de ti**: elige tu estado y municipio y escucha las radios de tu rumbo. Tu elección se guarda solo en tu teléfono, sin GPS.
@@ -24,7 +25,7 @@ Onda Mundial es una app de **radio por internet** para Android, limpia y directa
 - 🏷️ **Nombres cortos y logos de cada emisora**: nada de nombres gigantes que tapan el reproductor; cada estación muestra su logo público (con caché en tu teléfono) o un avatar bonito si no tiene.
 - 👤 **Perfil de cada emisora**: portada, logo grande, ciudad, géneros, calidad disponible, canción que suena, sitio web y emisoras parecidas.
 - 📶 **Las listas cargan aunque la red tropiece**: la app reintenta entre espejos del directorio y, si no hay conexión, muestra tu última lista guardada en el teléfono en vez de una pantalla vacía.
-- 📴 **Si una radio no responde**, la app prueba sola sus otras transmisiones y, si ninguna suena, te lo dice claro y te sugiere otra. Las caídas conocidas se marcan en la lista.
+- 📴 **Si una radio no responde**, la app resuelve redirecciones y listas de transmisión, prueba sola todas sus transmisiones y, si ninguna suena, busca el enlace actualizado en el sitio oficial de la emisora — incluido su mini reproductor incrustado — y lo guarda para la próxima vez. Si la emisora parece bloqueada en tu país, te lo dice claro y te ofrece alternativas parecidas que sí suenan, más el enlace a su sitio oficial.
 - ⏰ **Despertador con radio**: despierta con tu estación favorita, volumen que sube suave y botón para posponer. Si la estación falla, suena un tono de respaldo.
 - 🧩 **Widget** para tu pantalla de inicio: play/pausa sin abrir la app.
 - 🚗 **Modo coche** con botones gigantes y soporte de **Android Auto** (Favoritas, Cerca de ti, México y Recientes desde la pantalla del coche).
@@ -32,14 +33,14 @@ Onda Mundial es una app de **radio por internet** para Android, limpia y directa
 - 🌙 Temporizador para dormir, controles en la notificación y pantalla de bloqueo.
 - 🔋 **Sin actividad fantasma**: si minimizas la app o apagas la pantalla, la radio sigue sonando; si la cierras por completo (la quitas de recientes), la reproducción se detiene y no sigue consumiendo datos ni batería.
 - 🌑 **Modo oscuro full AMOLED automático**: la app detecta sola el tema de tu teléfono y cambia en vivo sin reiniciar; en oscuro el fondo es **negro puro**, ideal de noche y para ahorrar batería en pantallas AMOLED. En Ajustes puedes elegir Claro, Oscuro AMOLED o Automático.
-- 🛡️ **Actualización obligatoria por seguridad**: la app busca sola si hay una versión nueva al abrirla; si la hay, la versión anterior queda obsoleta y te pide actualizar para seguir escuchando (se instala encima, sin perder tus datos, y Android te pide confirmar). Si no tienes internet y no se conoce una versión nueva, la radio sigue funcionando normal.
+- 🛡️ **Actualización a la versión más reciente**: la app busca sola si hay una versión nueva al abrirla; si la hay, te pide actualizar para seguir escuchando (se instala encima, sin perder tus datos, y Android te pide confirmar). Si no tienes internet y no se conoce una versión nueva, la radio sigue funcionando normal.
 - Sin cuenta, sin anuncios y sin rastreo. Tus favoritas, recientes y tu rumbo nunca salen de tu teléfono.
 
 ## Descargar
 
 👉 **[Descargar la última versión](https://github.com/angitstudioh/onda-mundial/releases/latest)**
 
-Ahí encontrarás el archivo `onda-mundial-vX.Y.apk` más reciente. Pesa menos de 1 MB.
+Ahí encontrarás el archivo `onda-mundial-vX.Y.apk` más reciente. Pesa 6.6 MB.
 
 ### Cómo instalar
 
